@@ -1,0 +1,5 @@
+Modelo,Acurácia,Precisão,Recall,F1-Score,ROC-AUC,Acurácia CV (5-fold)
+Regressão Logística,0.8689,0.8125,0.9286,0.8667,0.9578,0.8429
+Árvore de Decisão,0.7869,0.7143,0.8929,0.7937,0.7949,0.7149
+Random Forest,0.8689,0.8125,0.9286,0.8667,0.9529,0.8139
+SVM,0.918,0.871,0.9643,0.9153,0.9567,0.818
